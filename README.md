@@ -1,20 +1,33 @@
-# Hi, I'm Duval 👋
+<h1 align="center">👋 Hi, I'm Duval</h1>
+<h3 align="center">Full Stack Software Engineer · DevOps · Industry 5.0</h3>
 
-### Full Stack Software Engineer · DevOps · Industry 5.0
+<p align="center">📍 Paris area, France · 💼 Open to permanent positions and freelance missions · 🗣️ French, English</p>
 
-I build web and mobile applications end to end, from architecture to deployment.
-Computer Engineering degree (UCAC-ICAM) and Specialised Master's in Industry 5.0 (Icam Strasbourg-Europe).
+<p align="center">
+  <a href="https://www.linkedin.com/in/duval-constyl-fotso-9894ba1a7"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:duvalcon10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-📍 Paris area, France · 💼 Open to permanent positions and freelance missions · 🗣️ French, English
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=duval-constyl&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
+</p>
 
-<!-- Remove this line and the closing line to show the buttons.
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/duval-constyl-fotso-9894ba1a7)
-[![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:duvalcon10@gmail.com)
--->
+<details open>
+<summary><b>👤 About me</b></summary>
+<br>
 
----
+I build web and mobile applications end to end, from architecture to deployment and monitoring.
 
-## 🚀 Featured projects
+- 🎓 Computer Engineering degree (UCAC-ICAM) and Specialised Master's in Industry 5.0 (Icam Strasbourg-Europe)
+- 🔭 Currently building QuickService and Pozition
+- 🏭 At home both in software teams and in connected industry (IoT, digital twin)
+- 📜 Oracle Certified Foundations Associate · Scrum Fundamentals Certified
+
+</details>
+
+<details open>
+<summary><b>🚀 Featured projects</b></summary>
+<br>
 
 | Project | Overview | Stack |
 |---|---|---|
@@ -23,7 +36,11 @@ Computer Engineering degree (UCAC-ICAM) and Specialised Master's in Industry 5.0
 | [**IoT packaging station**](https://github.com/duval-constyl/MS5.0_Projet_Iot) | Station for insulin vials with traceability (team project, my role: IoT and supervision) | ESP32 · MQTT · OPC UA · Ignition · S7-1200 |
 | [**Line 5.0**](https://github.com/duval-constyl/MS5.0_Projet_5.0) | Transformation of an assembly line with 16 variants (team project, my role: IT and IoT) | FlexSim · IoT · Lean |
 
-## 🔒 My products (private code, demo on request)
+</details>
+
+<details>
+<summary><b>🔒 My products (private code, demo on request)</b></summary>
+<br>
 
 ### E-Manager · SaaS ERP for the events industry
 For decorators and equipment rental companies: quotes, invoicing, QR code inventory, scheduling, accounting and teams. Built solo, for a project owner.
@@ -50,7 +67,11 @@ Connects households with chefs, built in a team, for a project owner.
 
 `NestJS` `Next.js` `PostgreSQL` `Stripe Connect` `Docker`
 
-## 🛠️ Stack
+</details>
+
+<details open>
+<summary><b>🛠️ Tech stack</b></summary>
+<br>
 
 | Area | Technologies |
 |---|---|
@@ -66,7 +87,32 @@ Connects households with chefs, built in a team, for a project owner.
 | **Integrations** | ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white) ![Mobile Money](https://img.shields.io/badge/Mobile_Money-555555?style=flat) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat&logo=firebase&logoColor=white) ![API Claude](https://img.shields.io/badge/API_Claude-D97757?style=flat&logo=claude&logoColor=white) |
 | **Methods and tools** | ![Agile Scrum](https://img.shields.io/badge/Agile_Scrum-555555?style=flat) ![SAFe](https://img.shields.io/badge/SAFe-555555?style=flat) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat&logo=confluence&logoColor=white) ![Git](https://img.shields.io/badge/Git-F03C2E?style=flat&logo=git&logoColor=white) ![UML](https://img.shields.io/badge/UML-555555?style=flat) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) |
 
-## 💡 Recent experience
+</details>
+
+<details open>
+<summary><b>💡 Recent experience</b></summary>
+<br>
 
 - **Bpifrance** (2026): observability migration from Prometheus to Datadog on EKS clusters, within a DevSecOps team.
 - **Icam Grand Paris Sud** (2025): full stack and mobile engineer on healthcare projects.
+
+</details>
+
+<details open>
+<summary><b>📊 GitHub activity</b></summary>
+<br>
+
+<p align="center">
+  <img src="./assets/stats.svg" alt="GitHub stats">
+  <img src="./assets/top-langs.svg" alt="Most used languages">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=duval-constyl" alt="Contribution streak">
+</p>
+<p align="center">
+  <img src="./assets/github-snake.svg" alt="Contribution snake">
+</p>
+
+</details>
+
+<p align="center">💡 <em>Always ready for a new challenge. Let's build something together!</em></p>
