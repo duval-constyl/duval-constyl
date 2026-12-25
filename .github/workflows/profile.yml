@@ -26,7 +26,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&size_weight=0.7&count_weight=0.3&hide=html,css,scss,jupyter%20notebook&exclude_repo=${{ secrets.EXCLUDE_REPOS }}
           path: assets/top-langs.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
